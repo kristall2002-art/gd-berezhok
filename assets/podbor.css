@@ -25,3 +25,5 @@
 #podbor,#nomera{scroll-margin-top:20px}
 html[data-hc="1"] .qz,html[data-hc="1"] .qo,html[data-hc="1"] .qr{background:#fff;color:#000;border-color:#000}
 @media (max-width:560px){.qos{grid-template-columns:repeat(2,minmax(0,1fr))}.qo{min-height:56px;padding:10px}.qz{border-radius:22px}}
+/* узкий телефон: название короткое, «Забронировать» в шапке помещается */
+@media (max-width:380px){.hdr .hbtn{display:inline-flex;font-size:.82rem;padding:9px 13px}}
